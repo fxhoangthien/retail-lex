@@ -18,7 +18,7 @@ if ! ours && busy; then
 fi
 mkdir -p /var/www
 rm -rf "$DIR.new"; mkdir "$DIR.new"
-git -C "$REPO" archive HEAD index.html data.js img | tar -x -C "$DIR.new"; chmod -R a+rX "$DIR.new"
+git -C "$REPO" archive HEAD index.html data.js diagrams.js | tar -x -C "$DIR.new"; chmod -R a+rX "$DIR.new"
 rm -rf "$DIR.old"; if [ -d "$DIR" ]; then mv "$DIR" "$DIR.old"; fi; mv "$DIR.new" "$DIR"
 up() { for _ in 1 2 3 4 5 6; do curl -fsS -o /dev/null "http://127.0.0.1:$PORT/index.html" 2>/dev/null && return 0; sleep 1; done; return 1; }
 done_ok=0

@@ -4,7 +4,7 @@ Giao diện mới của retail-lex.vercel.app: nội dung giữ nguyên, trang t
 
 - `index.html`: giao diện và sơ đồ 3D
 - `data.js`: nội dung 19 sản phẩm và 5 dịch vụ (EN, VI)
-- `img/`: ảnh minh hoạ
+- `diagrams.js`: sơ đồ riêng cho từng sản phẩm và dịch vụ, vẽ bằng code (EN, VI)
 
 ## Chạy trên server
 
@@ -26,4 +26,3 @@ Script tự `git pull` rồi chạy trang ở cổng riêng, không sửa các w
 ## Còn thiếu trước khi ra mắt
 
 - Form liên hệ chưa nối với máy chủ.
-- Ảnh là ảnh minh hoạ, cần thay hoặc kiểm tra quyền sử dụng. `aisle`, `floor`, `belt` trích từ video của Intel (CC BY 4.0, giữ dòng ghi nguồn ở chân trang); các ảnh còn lại từ bộ mẫu Start Bootstrap.
